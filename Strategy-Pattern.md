@@ -40,4 +40,6 @@ All method is implemented except <b>display()</b>
 
 <hr>
 
+### Solution 3 with Strategy Pattern
+
 
