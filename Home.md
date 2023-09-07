@@ -21,7 +21,7 @@
 6. Flyweight
 7. Proxy
 
-## Behavioral Patterns
+## [Behavioral Patterns](https://github.com/khaled-taha/Design-Patterns/wiki/Behavioral-Patterns)
 
 1. Strategy
 2. Command
