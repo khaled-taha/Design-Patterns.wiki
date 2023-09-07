@@ -25,10 +25,19 @@ All method is implemented except <b>display()</b>
 
 <hr>
 
-### Solution 2 with interface:
+### Solution 2 with the interface:
 
+![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/632bbb9b-951f-426c-8467-60a63dc2d718)
 
+<b>Problem 1:</b> Suppose that there are 40 types of ducks in this game that can fly.
 
+<b>With this solution, you need to implement the fly() method in ALL of them. Right?💁‍♂️ <br>
+<i> Isn't this a duplicated code in these subclasses? </i></b>
 
+<b> Problem 2: What if you want to make some changes in the fly method's implementation? will you do that in ALLLLL 40 types!!!🙄 </b>
+
+### So, with this design, there is no reusability and maintainability.
+
+<hr>
 
 
