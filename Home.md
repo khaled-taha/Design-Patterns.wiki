@@ -23,9 +23,9 @@
 
 ## Behavioral Patterns
 
-1. Observer
+1. Strategy
 2. Command
-3. Strategy
+3. Observer
 4. State
 5. Chain of Responsibility
 6. Interpreter
