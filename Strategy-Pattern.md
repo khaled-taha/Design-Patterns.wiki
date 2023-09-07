@@ -42,4 +42,10 @@ All method is implemented except <b>display()</b>
 
 ### Solution 3 with Strategy Pattern
 
+<b> <i> Design Principle: </i> </b>
+Identify the aspects of your application that vary and separate them from what stays the same.
+
+<b>In other words,</b> take the parts that vary and encapsulate them, so that later you can alter or extend the parts that vary without affecting those that don’t.
+
+
 
