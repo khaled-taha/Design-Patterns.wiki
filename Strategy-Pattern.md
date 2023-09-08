@@ -51,7 +51,7 @@ We know that fly() and quack() are the parts of the Duck class that vary across 
 
 We should include behavior setter methods in the Duck classes so that we can change the MallardDuck’s flying behavior at runtime.
 
-So, <b> Program to an interface, not an implementation. That way, the Duck classes won’t need to know any of the implementation details for their own behaviors. </b>
+<b> <i> Design Principle: </i> </b> Program to an interface, not an implementation. That way, the Duck classes won’t need to know any of the implementation details for their own behaviors.
 
 <hr>
 
@@ -69,14 +69,24 @@ Sooo, the final design of our problem is:
 With this design, other types of objects can reuse our fly and quack behaviors because these behaviors are no longer hidden away in our Duck classes! And we can add new behaviors without modifying any of our existing behavior classes or touching any of the Duck classes that use flying behaviors. So we get the benefit of **REUSE** without all the baggage that comes along with inheritance.
 
 
+<b> <i> Design Principle: </i> </b> Favor composition (HAS-A) over inheritance (IS-A).💁‍♂️
+
+When you put two classes together like this you’re using composition. Instead of inheriting their behavior, the ducks get their behavior by being composed with the right behavior object.
 
 
+As you’ve seen, creating systems using composition gives you a lot more flexibility. Not only does it let you encapsulate a family of algorithms into their own set of classes, but it also lets you change behavior at runtime as long as the object you’re composing with implements the correct behavior interface.
 
 
+## This Solution is Called Strategy Pattern: 
+
+**The Strategy Pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable. Strategy lets the algorithm vary independently from clients that use it.**
 
 
 <hr>
-Why do we use the interface instead of the abstract class in this solution?
+
+## BULLET POINTS
+
+1. Why do we use the interface instead of the abstract class in this solution?
 
 It's possible to use an abstract class with purely abstract methods instead of an interface in the Strategy Pattern, doing so would still introduce some coupling between the context and the strategies. Additionally, abstract classes are more suited for situations where you want to share some common implementation among multiple subclasses, which is not the primary goal of the Strategy Pattern. Therefore, interfaces are generally preferred for defining strategies in this pattern.
 
@@ -84,6 +94,68 @@ Example:
 
 ![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/0837af42-8eef-4e8b-942a-800393f0dc7b)
 
+<hr>
+
+2.
+
+![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/b5728908-086e-416d-94b0-adcef2d6d434)
+
+<hr>
+
+3. Other problems that can be solved with the strategy pattern.
+
+### Sorting Algorithms:
+
+**Problem:** You want to sort a collection of objects, but you need the flexibility to switch between different sorting algorithms (e.g., bubble sort, quicksort, merge sort) without changing the client code.
+
+**Solution:** Define a sorting strategy interface with a sort method and create concrete strategy classes for each sorting algorithm. The client can then choose which strategy to use.
+
+
+
+### Payment Processing:
+
+**Problem:** You are building an e-commerce platform, and you need to support multiple payment gateways (e.g., credit card, PayPal, Bitcoin) and switch between them easily.
+
+**Solution:** Create a payment strategy interface with methods like processPayment and refundPayment. Implement concrete strategies for each payment gateway, allowing the client to select the appropriate one.
+
+
+### Image Compression:
+
+**Problem:** You want to apply different compression algorithms (e.g., JPEG, PNG, GIF) to images based on user preferences or image types.
+
+**Solution:** Define an image compression strategy interface with a compress method. Create concrete strategy classes for each compression algorithm, and let the client choose the strategy to apply.
+
+
+### Travel Booking:
+
+**Problem:** You are developing a travel booking system, and you need to calculate fares for different modes of transportation (e.g., flights, trains, buses) with varying pricing policies.
+
+**Solution:** Define a fare calculation strategy interface with a calculateFare method. Implement concrete strategies for each transportation mode's pricing policy, allowing the system to calculate fares dynamically.
+
+
+### Text Editor Formatting:
+
+**Problem:** You are building a text editor, and you want to support various text formatting options (e.g., bold, italic, underline) that can be toggled on and off.
+
+**Solution:** Create a text formatting strategy interface with methods like applyFormat and removeFormat. Implement concrete strategies for each formatting option, enabling users to switch between them.
+
+### Game Character Abilities:
+
+**Problem:** You are designing a video game with different character classes (e.g., warrior, mage, archer), each having unique abilities and behaviors.
+
+**Solution:** Define a character behavior strategy interface with methods like attack and move. Create concrete strategy classes for each character class, allowing characters to exhibit their unique abilities.
+
+### Discount Calculations:
+
+**Problem:** You are developing an e-commerce platform, and you need to calculate discounts differently based on user types (e.g., regular customers, premium members).
+
+**Solution:** Define a discount calculation strategy interface with a calculateDiscount method. Implement concrete strategies for each user type's discount calculation logic, making it easy to change discount rules.
+
+### Inventory Management:
+
+**Problem:** You want to manage inventory levels differently for various types of products (e.g., perishable goods, non-perishable items).
+
+**Solution:** Create an inventory management strategy interface with methods like restock and sell. Implement concrete strategies for each product type, allowing dynamic inventory management.
 
 
 
