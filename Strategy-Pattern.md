@@ -47,5 +47,13 @@ Identify the aspects of your application that vary and separate them from what s
 
 <b>In other words,</b> take the parts that vary and encapsulate them, so that later you can alter or extend the parts that vary without affecting those that don’t.
 
+We know that fly() and quack() are the parts of the Duck class that vary across ducks. To separate these behaviors from the Duck class, we’ll pull both methods out of the Duck class and create a new set of classes to represent each behavior.
+
+We should include behavior setter methods in the Duck classes so that we can change the MallardDuck’s flying behavior at runtime.
+
+So, <b> Program to an interface, not an implementation. That way, the Duck classes won’t need to know any of the implementation details for their own behaviors. </b>
+
+
+
 
 
