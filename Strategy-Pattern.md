@@ -53,6 +53,35 @@ We should include behavior setter methods in the Duck classes so that we can cha
 
 So, <b> Program to an interface, not an implementation. That way, the Duck classes won’t need to know any of the implementation details for their own behaviors. </b>
 
+<hr>
+![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/5643d249-0748-4981-b7dd-16318d3b108a)
+
+![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/3082aa41-f632-4292-98fc-62592d62e055)
+
+<b> We know it’s a Dog, but we can now use the animal reference polymorphically. </b>
+<hr>
+
+Sooo, the final design of our problem is:
+
+![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/5719fd32-db6a-4043-94c3-d832a4015b26)
+
+With this design, other types of objects can reuse our fly and quack behaviors because these behaviors are no longer hidden away in our Duck classes! And we can add new behaviors without modifying any of our existing behavior classes or touching any of the Duck classes that use flying behaviors. So we get the benefit of **REUSE** without all the baggage that comes along with inheritance.
+
+
+
+
+
+
+
+
+<hr>
+Why do we use the interface instead of the abstract class in this solution?
+
+It's possible to use an abstract class with purely abstract methods instead of an interface in the Strategy Pattern, doing so would still introduce some coupling between the context and the strategies. Additionally, abstract classes are more suited for situations where you want to share some common implementation among multiple subclasses, which is not the primary goal of the Strategy Pattern. Therefore, interfaces are generally preferred for defining strategies in this pattern.
+
+Example:
+
+![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/0837af42-8eef-4e8b-942a-800393f0dc7b)
 
 
 
