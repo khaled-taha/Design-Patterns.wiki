@@ -54,6 +54,7 @@ We should include behavior setter methods in the Duck classes so that we can cha
 So, <b> Program to an interface, not an implementation. That way, the Duck classes won’t need to know any of the implementation details for their own behaviors. </b>
 
 <hr>
+
 ![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/5643d249-0748-4981-b7dd-16318d3b108a)
 
 ![image](https://github.com/khaled-taha/Design-Patterns/assets/61011535/3082aa41-f632-4292-98fc-62592d62e055)
