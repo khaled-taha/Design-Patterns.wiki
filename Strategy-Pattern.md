@@ -158,4 +158,5 @@ Example:
 **Solution:** Create an inventory management strategy interface with methods like restock and sell. Implement concrete strategies for each product type, allowing dynamic inventory management.
 
 
+[Code](https://github.com/khaled-taha/Design-Patterns/tree/9c65e7d597bd9561db8e9f671cc3e6c0b156cb82/src/main/java/org/designPatterns/behavioral_patterns/strategy_pattern)
 
